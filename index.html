@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio pribadi dan profil profesional." />
+  <title>Nama Kamu — Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigasi -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="nav-logo">NamaKamu<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Portofolio</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Ganti tema" title="Ganti tema">
+          🌙
+        </button>
+        <button id="menuToggle" class="btn-icon menu-toggle" aria-label="Buka menu">
+          ☰
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Perkenalan -->
+    <section id="hero" class="hero container">
+      <div class="hero-content">
+        <p class="hero-greeting">Halo, saya</p>
+        <h1 class="hero-title">Nama Lengkap Kamu</h1>
+        <p class="hero-subtitle">
+          Profesi / Keahlian Utama (misal: Web Developer &amp; UI Designer).
+          Tulis ringkasan singkat satu atau dua kalimat tentang apa yang kamu kerjakan.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Lihat Portofolio</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <!-- Ganti src dengan foto profilmu di folder assets/, misal: assets/profile.jpg -->
+      <div class="hero-avatar">
+        <div class="avatar-placeholder">Foto Profil</div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya & Keahlian -->
+    <section id="about" class="section container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Ceritakan latar belakang, minat, dan pengalamanmu di sini. Jelaskan
+            secara singkat masalah apa yang senang kamu selesaikan atau karya
+            seperti apa yang biasa kamu buat.
+          </p>
+          <p>
+            Kamu juga bisa menambahkan link untuk mengunduh CV jika ada:
+            <a href="assets/cv.pdf" class="text-link" target="_blank" rel="noopener">Unduh CV (PDF)</a>.
+          </p>
+        </div>
+
+        <div class="skills-box">
+          <h3>Keahlian</h3>
+          <ul class="skills-list">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>UI/UX Design</li>
+            <li>Git &amp; GitHub</li>
+            <!-- Tambahkan keahlian lainnya di sini -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Proyek / Portofolio -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Portofolio</h2>
+      <div class="projects-grid">
+        <!-- Proyek 1 -->
+        <article class="project-card">
+          <div class="project-thumb">Gambar Proyek 1</div>
+          <div class="project-body">
+            <h3>Judul Proyek Pertama</h3>
+            <p>Deskripsi singkat tentang proyek ini, tujuan, dan peranmu di dalamnya.</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">Kode Sumber</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyek 2 -->
+        <article class="project-card">
+          <div class="project-thumb">Gambar Proyek 2</div>
+          <div class="project-body">
+            <h3>Judul Proyek Kedua</h3>
+            <p>Deskripsi singkat tentang proyek ini, tujuan, dan hasil yang dicapai.</p>
+            <div class="project-tags">
+              <span>Desain</span>
+              <span>Figma</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Lihat Karya →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyek 3 -->
+        <article class="project-card">
+          <div class="project-thumb">Gambar Proyek 3</div>
+          <div class="project-body">
+            <h3>Judul Proyek Ketiga</h3>
+            <p>Deskripsi singkat tentang proyek atau eksperimen lain yang pernah dibuat.</p>
+            <div class="project-tags">
+              <span>Web App</span>
+              <span>API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">Kode Sumber</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="section container contact-section">
+      <h2 class="section-title">Kontak</h2>
+      <p class="contact-desc">
+        Tertarik berkolaborasi atau sekadar menyapa? Kamu bisa menghubungi saya melalui tautan di bawah ini.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:emailkamu@example.com" class="btn btn-primary">Kirim Email</a>
+        <a href="https://github.com/username" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/username" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/username" class="btn btn-outline" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nama Kamu. Dibuat secara mandiri.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
