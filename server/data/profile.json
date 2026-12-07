@@ -52,30 +52,24 @@
   ],
   "experience": [
     {
-      "date": "2024 — Sekarang",
-      "title": "Freelance Web Developer",
-      "place": "Mandiri / Remote",
-      "description": "Mengerjakan pembuatan website portofolio, company profile, dan landing page untuk berbagai klien."
+      "date": "2026 — 2026",
+      "title": "Magang sebagai designer poster",
+      "place": "Kelompok",
+      "description": "Mengerjakan pembuatan design poster ajakan, company profile, dan landing page untuk berbagai klien."
     },
     {
-      "date": "2023 — 2024",
-      "title": "Junior Front-End / Magang",
-      "place": "Nama Perusahaan / Tim",
-      "description": "Membantu pengembangan komponen UI, perbaikan tampilan responsif, dan kolaborasi menggunakan Git."
+      "date": "",
+      "title": "",
+      "place": "",
+      "description": ""
     }
   ],
   "education": [
     {
-      "date": "2021 — 2025",
-      "title": "S1 / Jurusan Terkait",
-      "place": "Nama Universitas / Institusi",
-      "description": "Fokus pada pengembangan perangkat lunak, desain web, dan manajemen proyek digital."
-    },
-    {
-      "date": "2023",
-      "title": "Sertifikasi Full-Stack Web",
-      "place": "Platform Belajar Online",
-      "description": "Menyelesaikan pelatihan intensif React, Node.js, REST API, dan dasar deployment modern."
+      "date": "2023 — 2026",
+      "title": "SMK / Jurusan Teknik Komputer dan Jaringan",
+      "place": "SMK Walisongo Jakarta",
+      "description": "Fokus pada pengembangan perangkat lunak dan keras, perkabelan, dan manajemen proyek denah."
     }
   ],
   "projects": [
