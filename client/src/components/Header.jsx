@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Header({ brand, theme, onToggleTheme }) {
+export default function Header({ brand }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
@@ -22,14 +22,6 @@ export default function Header({ brand, theme, onToggleTheme }) {
         </ul>
 
         <div className="nav-actions">
-          <button
-            className="btn-icon"
-            onClick={onToggleTheme}
-            aria-label="Ganti tema"
-            title="Ganti tema"
-          >
-            {theme === "dark" ? "☀️" : "🌙"}
-          </button>
           <button
             className="btn-icon menu-toggle"
             onClick={() => setMenuOpen((prev) => !prev)}

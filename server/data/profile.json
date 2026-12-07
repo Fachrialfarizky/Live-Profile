@@ -1,31 +1,31 @@
 {
-  "brand": "NamaKamu",
+  "brand": "Yuuhao",
   "hero": {
     "badge": "Tersedia untuk Proyek & Kolaborasi",
-    "name": "Nama Lengkap Kamu",
+    "name": "Fachri Alfarizky",
     "role": "Web Developer & UI/UX Designer",
     "subtitle": "Saya merancang dan membangun website yang cepat, responsif, dan mudah digunakan untuk membantu ide maupun bisnis tampil maksimal secara online.",
     "cvUrl": "/assets/cv.pdf"
   },
   "stats": [
-    { "number": "15+", "label": "Proyek Selesai" },
-    { "number": "2+", "label": "Tahun Pengalaman" },
-    { "number": "10+", "label": "Klien & Kolaborasi" },
-    { "number": "100%", "label": "Komitmen Kualitas" }
+    { "number": "2+", "label": "Proyek Selesai" },
+    { "number": "2+", "label": "Bulan Pengalaman" },
+    { "number": "0+", "label": "Klien & Kolaborasi" },
+    { "number": "50%", "label": "Komitmen Kualitas" }
   ],
   "about": {
     "bio": "Saya adalah seorang kreator digital yang fokus pada pengembangan web modern dan desain antarmuka yang bersih. Saya senang mengubah ide kompleks menjadi tampilan yang sederhana, rapi, dan nyaman dipakai.",
     "details": [
-      { "label": "Nama", "value": "Nama Lengkap Kamu" },
-      { "label": "Domisili", "value": "Indonesia" },
-      { "label": "Email", "value": "emailkamu@example.com" },
+      { "label": "Nama", "value": "Fachri Alfarizky" },
+      { "label": "Domisili", "value": "Jakarta" },
+      { "label": "Email", "value": "fachri.alfarizky0704@gmail.com" },
       { "label": "Status", "value": "Terbuka untuk Freelance / Full-time" }
     ],
     "skills": [
-      { "name": "HTML & CSS", "level": 90 },
-      { "name": "JavaScript & React", "level": 82 },
-      { "name": "Node.js & Express", "level": 75 },
-      { "name": "UI/UX Design (Figma)", "level": 85 }
+      { "name": "HTML & CSS", "level": 6 },
+      { "name": "JavaScript & React", "level": 3 },
+      { "name": "Node.js & Express", "level": 3 },
+      { "name": "UI/UX Design (Figma)", "level": 2 }
     ]
   },
   "services": [
@@ -43,6 +43,11 @@
       "icon": "⚙️",
       "title": "Backend & API",
       "description": "Membuat REST API ringan menggunakan Node.js dan Express untuk kebutuhan website dinamis."
+    },
+    {
+      "icon": "🤖",
+      "title": "Membuat Design menggunakan model AI",
+      "description": "Membuat desain UI/UX menggunakan model AI untuk mempercepat proses pembuatan desain dan prototipe."
     }
   ],
   "experience": [
@@ -138,9 +143,9 @@
     }
   ],
   "contact": {
-    "email": "emailkamu@example.com",
+    "email": "fachri.alfarizky0704@gmail.com",
     "github": "https://github.com/Fachrialfarizky",
-    "linkedin": "https://linkedin.com/in/username",
-    "instagram": "https://instagram.com/username"
+    "linkedin": "https://www.linkedin.com/in/fachri-alfarizky-915058431?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "instagram": "https://instagram.com/garcorcuy"
   }
 }

@@ -26,7 +26,10 @@ export default function About({ about }) {
                 <span>{skill.level}%</span>
               </div>
               <div className="skill-bar">
-                <div className="skill-fill" style={{ width: `${skill.level}%` }} />
+                <div
+                  className="skill-fill"
+                  style={{ "--skill-width": `${skill.level}%` }}
+                />
               </div>
             </div>
           ))}

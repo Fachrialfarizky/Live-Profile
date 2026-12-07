@@ -14,17 +14,6 @@ import Footer from "./components/Footer.jsx";
 export default function App() {
   const [profile, setProfile] = useState(null);
   const [error, setError] = useState("");
-  const [theme, setTheme] = useState(() => localStorage.getItem("theme") || "light");
-
-  useEffect(() => {
-    const root = document.documentElement;
-    if (theme === "dark") {
-      root.setAttribute("data-theme", "dark");
-    } else {
-      root.removeAttribute("data-theme");
-    }
-    localStorage.setItem("theme", theme);
-  }, [theme]);
 
   useEffect(() => {
     fetch("/api/profile")
@@ -35,6 +24,52 @@ export default function App() {
       .then((data) => setProfile(data))
       .catch((err) => setError(err.message));
   }, []);
+
+  useEffect(() => {
+    if (!profile) return;
+
+    const targets = document.querySelectorAll(
+      "main > section, .service-card, .project-card, .testimonial-card, .blog-card, .stat-card"
+    );
+
+    targets.forEach((el) => el.classList.add("reveal"));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+
+    const handleAnchorClick = (e) => {
+      const link = e.target.closest('a[href^="#"]');
+      if (!link) return;
+
+      const hash = link.getAttribute("href");
+      if (!hash || hash === "#") return;
+
+      const targetSection = document.querySelector(hash);
+      if (!targetSection) return;
+
+      targetSection.classList.add("is-visible");
+      targetSection.classList.remove("slide-target");
+      void targetSection.offsetWidth;
+      targetSection.classList.add("slide-target");
+    };
+
+    document.addEventListener("click", handleAnchorClick);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("click", handleAnchorClick);
+    };
+  }, [profile]);
 
   if (error) {
     return (
@@ -54,11 +89,7 @@ export default function App() {
 
   return (
     <>
-      <Header
-        brand={profile.brand}
-        theme={theme}
-        onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
-      />
+      <Header brand={profile.brand} />
       <main>
         <Hero hero={profile.hero} />
         <Stats stats={profile.stats} />
