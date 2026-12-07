@@ -2,12 +2,17 @@
   "name": "live-profile",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Website portofolio pribadi dengan React dan Node.js (Express)",
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",
     "dev:server": "npm --prefix server run dev",
     "dev:client": "npm --prefix client run dev",
-    "build": "npm --prefix client run build",
+    "build": "npm --prefix client install && npm --prefix client run build",
     "start": "npm --prefix server start"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
   }
 }

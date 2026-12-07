@@ -43,7 +43,7 @@ export default function App() {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.04, rootMargin: "0px 0px -20px 0px" }
     );
 
     targets.forEach((el) => observer.observe(el));

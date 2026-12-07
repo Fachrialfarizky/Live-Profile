@@ -63,6 +63,10 @@ if (fs.existsSync(clientDist)) {
   });
 }
 
-app.listen(PORT, () => {
-  console.log(`Server Node.js berjalan di http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Server Node.js berjalan di http://localhost:${PORT}`);
+  });
+}
+
+export default app;
