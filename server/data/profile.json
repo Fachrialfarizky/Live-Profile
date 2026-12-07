@@ -1,0 +1,146 @@
+{
+  "brand": "NamaKamu",
+  "hero": {
+    "badge": "Tersedia untuk Proyek & Kolaborasi",
+    "name": "Nama Lengkap Kamu",
+    "role": "Web Developer & UI/UX Designer",
+    "subtitle": "Saya merancang dan membangun website yang cepat, responsif, dan mudah digunakan untuk membantu ide maupun bisnis tampil maksimal secara online.",
+    "cvUrl": "/assets/cv.pdf"
+  },
+  "stats": [
+    { "number": "15+", "label": "Proyek Selesai" },
+    { "number": "2+", "label": "Tahun Pengalaman" },
+    { "number": "10+", "label": "Klien & Kolaborasi" },
+    { "number": "100%", "label": "Komitmen Kualitas" }
+  ],
+  "about": {
+    "bio": "Saya adalah seorang kreator digital yang fokus pada pengembangan web modern dan desain antarmuka yang bersih. Saya senang mengubah ide kompleks menjadi tampilan yang sederhana, rapi, dan nyaman dipakai.",
+    "details": [
+      { "label": "Nama", "value": "Nama Lengkap Kamu" },
+      { "label": "Domisili", "value": "Indonesia" },
+      { "label": "Email", "value": "emailkamu@example.com" },
+      { "label": "Status", "value": "Terbuka untuk Freelance / Full-time" }
+    ],
+    "skills": [
+      { "name": "HTML & CSS", "level": 90 },
+      { "name": "JavaScript & React", "level": 82 },
+      { "name": "Node.js & Express", "level": 75 },
+      { "name": "UI/UX Design (Figma)", "level": 85 }
+    ]
+  },
+  "services": [
+    {
+      "icon": "💻",
+      "title": "Web Development",
+      "description": "Membangun website profil, landing page, hingga aplikasi web full-stack yang cepat dan SEO-friendly."
+    },
+    {
+      "icon": "🎨",
+      "title": "UI/UX Design",
+      "description": "Merancang tampilan antarmuka yang modern, konsisten, dan nyaman di desktop maupun HP."
+    },
+    {
+      "icon": "⚙️",
+      "title": "Backend & API",
+      "description": "Membuat REST API ringan menggunakan Node.js dan Express untuk kebutuhan website dinamis."
+    }
+  ],
+  "experience": [
+    {
+      "date": "2024 — Sekarang",
+      "title": "Freelance Web Developer",
+      "place": "Mandiri / Remote",
+      "description": "Mengerjakan pembuatan website portofolio, company profile, dan landing page untuk berbagai klien."
+    },
+    {
+      "date": "2023 — 2024",
+      "title": "Junior Front-End / Magang",
+      "place": "Nama Perusahaan / Tim",
+      "description": "Membantu pengembangan komponen UI, perbaikan tampilan responsif, dan kolaborasi menggunakan Git."
+    }
+  ],
+  "education": [
+    {
+      "date": "2021 — 2025",
+      "title": "S1 / Jurusan Terkait",
+      "place": "Nama Universitas / Institusi",
+      "description": "Fokus pada pengembangan perangkat lunak, desain web, dan manajemen proyek digital."
+    },
+    {
+      "date": "2023",
+      "title": "Sertifikasi Full-Stack Web",
+      "place": "Platform Belajar Online",
+      "description": "Menyelesaikan pelatihan intensif React, Node.js, REST API, dan dasar deployment modern."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "category": "web",
+      "categoryLabel": "Web",
+      "title": "Website Company Profile",
+      "description": "Website profil bisnis responsif dengan navigasi cepat dan tampilan modern.",
+      "tags": ["React", "CSS", "Vite"],
+      "demoUrl": "#",
+      "repoUrl": "#"
+    },
+    {
+      "id": 2,
+      "category": "design",
+      "categoryLabel": "Desain",
+      "title": "Desain Aplikasi Mobile",
+      "description": "Eksplorasi UI/UX untuk aplikasi pencatat aktivitas harian dengan mode gelap.",
+      "tags": ["Figma", "UI/UX"],
+      "demoUrl": "#",
+      "repoUrl": null
+    },
+    {
+      "id": 3,
+      "category": "app",
+      "categoryLabel": "Aplikasi",
+      "title": "Dashboard Manajemen Tugas",
+      "description": "Aplikasi web interaktif untuk mencatat, memfilter, dan memantau progres pekerjaan.",
+      "tags": ["React", "Node.js", "Express"],
+      "demoUrl": "#",
+      "repoUrl": "#"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Pengerjaannya cepat, komunikasinya jelas, dan hasil websitenya rapi di desktop maupun HP.",
+      "author": "Nama Klien 1",
+      "role": "Founder, Bisnis Lokal"
+    },
+    {
+      "quote": "Desain antarmukanya bersih dan mudah dipahami oleh pengguna baru. Sangat direkomendasikan!",
+      "author": "Nama Rekan / Klien 2",
+      "role": "Product Manager"
+    }
+  ],
+  "blog": [
+    {
+      "id": 1,
+      "meta": "Desember 2026 • Tips Web",
+      "title": "Membangun Portofolio Modern dengan React dan Node.js",
+      "excerpt": "Langkah praktis memisahkan komponen tampilan dan API backend agar mudah dikembangkan."
+    },
+    {
+      "id": 2,
+      "meta": "November 2026 • Desain",
+      "title": "Prinsip Dasar Tata Letak yang Rapi dan Responsif",
+      "excerpt": "Mengenal penggunaan Grid, Flexbox, dan hierarki tipografi agar halaman enak dibaca."
+    },
+    {
+      "id": 3,
+      "meta": "Oktober 2026 • Produktivitas",
+      "title": "Alur Kerja Sederhana dengan Git & GitHub",
+      "excerpt": "Panduan singkat menyimpan versi kode dan berkolaborasi tanpa takut kehilangan file."
+    }
+  ],
+  "contact": {
+    "email": "emailkamu@example.com",
+    "github": "https://github.com/Fachrialfarizky",
+    "linkedin": "https://linkedin.com/in/username",
+    "instagram": "https://instagram.com/username"
+  }
+}
