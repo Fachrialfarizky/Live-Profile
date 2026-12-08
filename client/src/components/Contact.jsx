@@ -16,19 +16,19 @@ export default function Contact({ contact }) {
 
     try {
       const targetEmail = contact.email || "fachri.alfarizky0704@gmail.com";
+      const formData = new FormData();
+      formData.append("name", form.name);
+      formData.append("email", form.email);
+      formData.append("message", form.message);
+      formData.append("_subject", `Pesan Portofolio dari ${form.name}`);
+      formData.append("_template", "table");
+
       const res = await fetch(`https://formsubmit.co/ajax/${targetEmail}`, {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
           Accept: "application/json"
         },
-        body: JSON.stringify({
-          name: form.name,
-          email: form.email,
-          message: form.message,
-          _subject: `Pesan Portofolio dari ${form.name}`,
-          _template: "table"
-        })
+        body: formData
       });
       const data = await res.json();
       if (!res.ok || data.success === "false") {
@@ -37,7 +37,11 @@ export default function Contact({ contact }) {
       setStatus(`Terima kasih ${form.name}, pesanmu berhasil diteruskan ke email!`);
       setForm({ name: "", email: "", message: "" });
     } catch (err) {
-      setStatus(err.message);
+      const targetEmail = contact.email || "fachri.alfarizky0704@gmail.com";
+      const subject = encodeURIComponent(`Pesan Portofolio dari ${form.name}`);
+      const body = encodeURIComponent(`Nama: ${form.name}\nEmail: ${form.email}\n\nPesan:\n${form.message}`);
+      window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
+      setStatus("Layanan form terblokir oleh browser/jaringan. Membuka aplikasi email sebagai alternatif...");
     } finally {
       setSending(false);
     }
