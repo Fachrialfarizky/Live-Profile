@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
+import Timeline from "./components/Timeline.jsx";
 import Portfolio from "./components/Portfolio.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
@@ -85,6 +86,7 @@ export default function App() {
       <main>
         <Hero hero={profile.hero} />
         <About about={profile.about} />
+        <Timeline experience={profile.experience} education={profile.education} />
         <Portfolio projects={profile.projects} />
         <Contact contact={profile.contact} />
       </main>

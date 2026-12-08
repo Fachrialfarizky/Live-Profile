@@ -16,7 +16,7 @@ export default function Portfolio({ projects }) {
               ))}
             </div>
 
-            <div className="project-links">
+            {/* <div className="project-links">
               {project.demoUrl && (
                 <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
                   Lihat Demo →
@@ -27,7 +27,7 @@ export default function Portfolio({ projects }) {
                   GitHub
                 </a>
               )}
-            </div>
+            </div> */}
           </article>
         ))}
       </div>

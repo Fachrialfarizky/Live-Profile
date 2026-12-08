@@ -14,6 +14,7 @@ export default function Header({ brand }) {
 
         <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
           <li><a href="#about" onClick={closeMenu}>Tentang</a></li>
+          <li><a href="#experience" onClick={closeMenu}>Pengalaman</a></li>
           <li><a href="#portfolio" onClick={closeMenu}>Portofolio</a></li>
           <li><a href="#contact" onClick={closeMenu}>Kontak</a></li>
         </ul>

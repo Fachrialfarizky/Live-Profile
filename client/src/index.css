@@ -305,6 +305,73 @@ section[id] {
 }
 
 /* =========================================
+   6b. Pengalaman & Pendidikan
+   ========================================= */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.timeline-heading {
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.timeline-list {
+  display: grid;
+  gap: 1rem;
+  border-left: 2px solid var(--border);
+  padding-left: 1.25rem;
+}
+
+.timeline-item {
+  position: relative;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.15rem 1.25rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.65rem;
+  top: 1.35rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+.timeline-date {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-item h4 {
+  font-size: 1.02rem;
+  margin-bottom: 0.2rem;
+}
+
+.timeline-place {
+  font-size: 0.88rem;
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.timeline-item p:last-child {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* =========================================
    7. Portofolio
    ========================================= */
 .projects-grid {
@@ -484,6 +551,7 @@ section[id] {
     height: min(170px, 55vw);
   }
 
+  .timeline-grid,
   .projects-grid,
   .contact-grid {
     grid-template-columns: 1fr;
