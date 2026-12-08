@@ -15,14 +15,26 @@ export default function Contact({ contact }) {
     setStatus("");
 
     try {
-      const res = await fetch("/api/contact", {
+      const targetEmail = contact.email || "fachri.alfarizky0704@gmail.com";
+      const res = await fetch(`https://formsubmit.co/ajax/${targetEmail}`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form)
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          message: form.message,
+          _subject: `Pesan Portofolio dari ${form.name}`,
+          _template: "table"
+        })
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Gagal mengirim pesan.");
-      setStatus(data.message);
+      if (!res.ok || data.success === "false") {
+        throw new Error(data.message || "Gagal mengirim pesan.");
+      }
+      setStatus(`Terima kasih ${form.name}, pesanmu berhasil diteruskan ke email!`);
       setForm({ name: "", email: "", message: "" });
     } catch (err) {
       setStatus(err.message);
@@ -33,18 +45,11 @@ export default function Contact({ contact }) {
 
   return (
     <section id="contact" className="section container">
-      <div className="cta-banner">
-        <div>
-          <h2>Punya Proyek atau Ide Menarik?</h2>
-          <p>Mari diskusikan bagaimana kita bisa mewujudkannya bersama.</p>
-        </div>
-        <a href={`mailto:${contact.email}`} className="btn btn-light">Email Langsung</a>
-      </div>
+      <h2 className="section-title">Kontak</h2>
 
       <div className="contact-grid">
         <div className="contact-info">
-          <h3>Hubungi Saya</h3>
-          <p>Kamu juga bisa terhubung melalui tautan media sosial di bawah ini:</p>
+          <p>Tertarik berkolaborasi atau ingin bertanya? Hubungi saya lewat pesan atau tautan berikut:</p>
           <div className="social-links">
             <a href={`mailto:${contact.email}`} className="btn btn-outline">Email</a>
             <a href={contact.github} className="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -54,42 +59,30 @@ export default function Contact({ contact }) {
         </div>
 
         <form className="contact-form" onSubmit={handleSubmit}>
-          <div className="form-group">
-            <label htmlFor="name">Nama</label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              value={form.name}
-              onChange={handleChange}
-              placeholder="Nama lengkapmu"
-              required
-            />
-          </div>
-          <div className="form-group">
-            <label htmlFor="email">Email</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              value={form.email}
-              onChange={handleChange}
-              placeholder="nama@email.com"
-              required
-            />
-          </div>
-          <div className="form-group">
-            <label htmlFor="message">Pesan</label>
-            <textarea
-              id="message"
-              name="message"
-              rows="4"
-              value={form.message}
-              onChange={handleChange}
-              placeholder="Tulis pesanmu di sini..."
-              required
-            />
-          </div>
+          <input
+            name="name"
+            type="text"
+            value={form.name}
+            onChange={handleChange}
+            placeholder="Nama kamu"
+            required
+          />
+          <input
+            name="email"
+            type="email"
+            value={form.email}
+            onChange={handleChange}
+            placeholder="Email kamu"
+            required
+          />
+          <textarea
+            name="message"
+            rows="4"
+            value={form.message}
+            onChange={handleChange}
+            placeholder="Tulis pesan..."
+            required
+          />
           <button type="submit" className="btn btn-primary" disabled={sending}>
             {sending ? "Mengirim..." : "Kirim Pesan"}
           </button>

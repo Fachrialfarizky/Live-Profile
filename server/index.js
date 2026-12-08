@@ -24,30 +24,6 @@ app.get("/api/profile", (req, res) => {
   }
 });
 
-// Endpoint untuk menerima pesan dari form kontak
-app.post("/api/contact", (req, res) => {
-  const { name, email, message } = req.body || {};
-
-  if (!name || !email || !message) {
-    return res.status(400).json({ error: "Nama, email, dan pesan wajib diisi." });
-  }
-
-  // Simpan pesan ke log server (atau bisa disambungkan ke database / email service nanti)
-  const entry = {
-    name,
-    email,
-    message,
-    receivedAt: new Date().toISOString(),
-  };
-
-  console.log("Pesan kontak baru diterima:", entry);
-
-  res.status(201).json({
-    success: true,
-    message: `Terima kasih ${name}, pesanmu sudah diterima oleh server!`,
-  });
-});
-
 // Sajikan folder assets (foto, CV, dll.)
 const assetsDir = path.resolve(__dirname, "..", "assets");
 if (fs.existsSync(assetsDir)) {

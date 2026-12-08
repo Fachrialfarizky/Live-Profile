@@ -1,13 +1,8 @@
 import { useEffect, useState } from "react";
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
-import Stats from "./components/Stats.jsx";
 import About from "./components/About.jsx";
-import Services from "./components/Services.jsx";
-import Timeline from "./components/Timeline.jsx";
 import Portfolio from "./components/Portfolio.jsx";
-import Testimonials from "./components/Testimonials.jsx";
-import Blog from "./components/Blog.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 
@@ -28,10 +23,7 @@ export default function App() {
   useEffect(() => {
     if (!profile) return;
 
-    const targets = document.querySelectorAll(
-      "main > section, .service-card, .project-card, .testimonial-card, .blog-card, .stat-card"
-    );
-
+    const targets = document.querySelectorAll("main > section, .project-card");
     targets.forEach((el) => el.classList.add("reveal"));
 
     const observer = new IntersectionObserver(
@@ -92,13 +84,8 @@ export default function App() {
       <Header brand={profile.brand} />
       <main>
         <Hero hero={profile.hero} />
-        <Stats stats={profile.stats} />
         <About about={profile.about} />
-        <Services services={profile.services} />
-        <Timeline experience={profile.experience} education={profile.education} />
         <Portfolio projects={profile.projects} />
-        <Testimonials testimonials={profile.testimonials} />
-        <Blog posts={profile.blog} />
         <Contact contact={profile.contact} />
       </main>
       <Footer brand={profile.brand} />
