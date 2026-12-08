@@ -256,10 +256,14 @@ section[id] {
   gap: 0.85rem;
 }
 
-.avatar-placeholder {
+.avatar-placeholder,
+.avatar-img {
   width: 200px;
   height: 200px;
   border-radius: 50%;
+}
+
+.avatar-placeholder {
   background-color: var(--bg-card);
   border: 2px dashed var(--border);
   display: flex;
@@ -267,6 +271,13 @@ section[id] {
   justify-content: center;
   color: var(--text-muted);
   font-size: 0.9rem;
+}
+
+.avatar-img {
+  object-fit: cover;
+  object-position: top center;
+  border: 3px solid var(--accent);
+  box-shadow: 0 10px 28px rgba(4, 11, 24, 0.45);
 }
 
 /* =========================================
@@ -467,7 +478,8 @@ section[id] {
     justify-content: center;
   }
 
-  .avatar-placeholder {
+  .avatar-placeholder,
+  .avatar-img {
     width: min(170px, 55vw);
     height: min(170px, 55vw);
   }

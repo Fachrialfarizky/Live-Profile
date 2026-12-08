@@ -14,7 +14,7 @@ export default function Hero({ hero }) {
       </div>
 
       <div className="hero-visual">
-        <div className="avatar-placeholder">Foto Profil</div>
+        <img src="/foto.jpg" alt="Foto Profil Fachri Alfarizky" className="avatar-img" />
       </div>
     </section>
   );
